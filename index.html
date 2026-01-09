@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PLAY SYNC</title>
+  <meta name="description" content="Music that fits your story. Cleared faster." />
+  <link rel="icon" href="./assets/play-syncs-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="./assets/play-syncs-logo.png" alt="PLAY SYNC logo" />
+      <span>PLAY SYNC</span>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#tracks" class="active">Tracks</a>
+      <a href="#playlist">Playlist</a>
+      <a href="#artists">Artists</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container">
+    <h1>Music that fits your story.<br/>Cleared faster.</h1>
+    <p>Curated music from Dale Play artists and publishing, designed for sync.</p>
+  </div>
+</section>
+
+<section id="tracks" class="tracks">
+  <div class="container tracks-layout">
+    <aside class="filters">
+      <h3>Filters</h3>
+      <label>Usage / Scene</label>
+      <select id="usageFilter">
+        <option value="">Any</option>
+        <option>Advertising</option>
+        <option>Film</option>
+        <option>TV Series</option>
+        <option>Trailer</option>
+        <option>Gaming</option>
+      </select>
+      <label>Mood</label>
+      <select id="moodFilter">
+        <option value="">Any</option>
+        <option>Energetic</option>
+        <option>Emotional</option>
+        <option>Dark</option>
+        <option>Happy</option>
+      </select>
+      <label>Energy</label>
+      <select id="energyFilter">
+        <option value="">Any</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+      <label>Rights</label>
+      <select id="rightsFilter">
+        <option value="">Any</option>
+        <option>One-stop</option>
+        <option>Split</option>
+      </select>
+    </aside>
+
+    <div class="results">
+      <input type="search" id="searchInput" placeholder="Search by mood, lyrics, theme or artist…" />
+      <div id="trackList"></div>
+    </div>
+  </div>
+</section>
+
+<section id="playlist" class="playlist">
+  <div class="container">
+    <h2>Playlist</h2>
+    <iframe src="https://open.spotify.com/embed/playlist/0zjmuRFXcjrcbVYP55ehEj"
+      width="100%" height="380" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  </div>
+</section>
+
+<section id="artists" class="artists">
+  <div class="container">
+    <h2>Artists (trial)</h2>
+    <p>Duki · Bizarrap · Nicki Nicole · No Te Va A Gustar · Airbag · Tan Biónica · BM · Callejero Fino · La Joaqui</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    © PLAY SYNC — For music supervision & sync inquiries.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

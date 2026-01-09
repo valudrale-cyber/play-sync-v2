@@ -1,0 +1,17 @@
+body{margin:0;font-family:system-ui,Arial;background:#0b0c10;color:#fff}
+.container{max-width:1200px;margin:auto;padding:20px}
+.site-header{position:sticky;top:0;background:#0b0c10;border-bottom:1px solid #222}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700}
+.brand img{width:32px;height:32px}
+nav a{color:#aaa;margin-left:15px;text-decoration:none}
+nav a.active,nav a:hover{color:#fff}
+.hero{text-align:center;padding:60px 0}
+.hero h1{font-size:48px}
+.tracks-layout{display:grid;grid-template-columns:260px 1fr;gap:20px}
+.filters{border-right:1px solid #222;padding-right:20px}
+.filters label{display:block;margin-top:15px;font-size:13px;color:#aaa}
+.filters select{width:100%;margin-top:5px;padding:6px;background:#111;color:#fff;border:1px solid #333}
+.results input{width:100%;padding:10px;margin-bottom:20px;background:#111;color:#fff;border:1px solid #333}
+.track-card{border:1px solid #222;padding:15px;margin-bottom:10px}
+.track-card .badge{display:inline-block;font-size:11px;padding:3px 6px;border:1px solid #444;margin-right:5px;color:#aaa}
